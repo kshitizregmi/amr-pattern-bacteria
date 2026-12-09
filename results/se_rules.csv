@@ -1,0 +1,13 @@
+species,rule,support (%),confidence (%),lift
+Salmonella enterica,aph(3'')-Ib -> aph(6)-Id,5.2,97.6,17.56
+Salmonella enterica,aph(6)-Id -> aph(3'')-Ib,5.2,93.1,17.56
+Salmonella enterica,aph(3'')-Ib + sul2 -> aph(6)-Id,3.7,97.8,17.59
+Salmonella enterica,aph(6)-Id + sul2 -> aph(3'')-Ib,3.7,93.2,17.58
+Salmonella enterica,aph(3'')-Ib + blaTEM-1 -> aph(6)-Id,2.7,97.5,17.53
+Salmonella enterica,aph(6)-Id + blaTEM-1 -> aph(3'')-Ib,2.7,94.3,17.78
+Salmonella enterica,aph(3'')-Ib + tet(A) -> aph(6)-Id,2.6,97.8,17.59
+Salmonella enterica,aph(6)-Id + tet(A) -> aph(3'')-Ib,2.6,91.6,17.27
+Salmonella enterica,aph(6)-Id + blaTEM-1 -> sul2,2.4,84.2,15.18
+Salmonella enterica,blaTEM-1 + sul2 -> aph(6)-Id,2.4,81.7,14.7
+Salmonella enterica,aph(3'')-Ib + blaTEM-1 -> sul2,2.3,85.2,15.36
+Salmonella enterica,blaTEM-1 + sul2 -> aph(3'')-Ib,2.3,80.0,15.09
