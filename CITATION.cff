@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the report below."
+title: "Data Mining of Antimicrobial Resistance Patterns Across Bacterial Pathogens"
+type: software
+authors:
+  - family-names: Regmi
+    given-names: Kshitiz
+    affiliation: "Department of Computer Science, Georgia State University"
+    email: kregmi3@student.gsu.edu
+    orcid: "https://orcid.org/0009-0007-4735-4323"
+repository-code: "https://github.com/kshitizregmi/amr-pattern-bacteria"
+keywords:
+  - antimicrobial resistance
+  - association rule mining
+  - FP-Growth
+  - bacterial lineages
+  - data leakage
+  - lineage-aware evaluation
+  - machine learning
+preferred-citation:
+  type: report
+  title: "Data Mining of Antimicrobial Resistance Patterns Across Bacterial Pathogens"
+  authors:
+    - family-names: Regmi
+      given-names: Kshitiz
+      affiliation: "Department of Computer Science, Georgia State University"
+      orcid: "https://orcid.org/0009-0007-4735-4323"
+  institution:
+    name: "Georgia State University"
+    city: Atlanta
+    region: GA
+    country: US
+  year: 2026
+  url: "https://github.com/kshitizregmi/amr-pattern-bacteria"
