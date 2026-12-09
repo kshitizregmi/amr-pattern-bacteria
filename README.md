@@ -1,6 +1,8 @@
 # Data Mining of Antimicrobial Resistance Patterns Across Bacterial Pathogens
 
-**Kshitiz Regmi** · Department of Computer Science, Georgia State University
+**Kshitiz Regmi**\
+Department of Computer Science, Georgia State University, Atlanta, GA, USA\
+✉️ [kregmi3@student.gsu.edu](mailto:kregmi3@student.gsu.edu) · ORCID: [0009-0007-4735-4323](https://orcid.org/0009-0007-4735-4323)
 
 This repository contains the code, result tables and figures for the report *Data Mining of Antimicrobial Resistance Patterns Across Bacterial Pathogens*. It applies two data mining tasks to 1.84 million NCBI Pathogen Detection records across five bacterial species:
 
