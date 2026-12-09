@@ -261,11 +261,13 @@ DRUGS          = ["ciprofloxacin", "gentamicin"]
 ## Citation
 
 ```bibtex
-@techreport{regmi2026amr,
-  title       = {Data Mining of Antimicrobial Resistance Patterns Across Bacterial Pathogens},
-  author      = {Regmi, Kshitiz},
-  institution = {Department of Computer Science, Georgia State University},
-  year        = {2026},
-  url         = {https://github.com/kshitizregmi/amr-pattern-bacteria}
+@misc{regmi2026amr,
+  title        = {Data Mining of Antimicrobial Resistance Patterns Across Bacterial Pathogens},
+  author       = {Regmi, Kshitiz},
+  year         = {2026},
+  howpublished = {\url{https://github.com/kshitizregmi/amr-pattern-bacteria}},
+  note         = {Project report, Department of Computer Science, Georgia State University}
 }
 ```
+
+GitHub also reads [CITATION.cff](CITATION.cff), which adds a **Cite this repository** button to the repository page.
