@@ -261,12 +261,15 @@ DRUGS          = ["ciprofloxacin", "gentamicin"]
 ## Citation
 
 ```bibtex
-@misc{regmi2026amr,
-  title        = {Data Mining of Antimicrobial Resistance Patterns Across Bacterial Pathogens},
+@article{regmi2026amr,
+  title        = {Evaluating Antimicrobial Resistance Prediction Across Bacterial Pathogens and Unseen Lineages},
   author       = {Regmi, Kshitiz},
   year         = {2026},
-  howpublished = {\url{https://github.com/kshitizregmi/amr-pattern-bacteria}},
-  note         = {Project report, Department of Computer Science, Georgia State University}
+  month        = {December},
+  journal      = {arXiv preprint},
+  eprint       = {2612.39329},
+  archivePrefix = {arXiv},
+  url          = {https://arxiv.org/abs/2612.39329}
 }
 ```
 

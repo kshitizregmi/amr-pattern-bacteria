@@ -18,17 +18,19 @@ keywords:
   - lineage-aware evaluation
   - machine learning
 preferred-citation:
-  type: report
-  title: "Data Mining of Antimicrobial Resistance Patterns Across Bacterial Pathogens"
+  type: article
+  title: "Evaluating Antimicrobial Resistance Prediction Across Bacterial Pathogens and Unseen Lineages"
   authors:
     - family-names: Regmi
       given-names: Kshitiz
       affiliation: "Department of Computer Science, Georgia State University"
       orcid: "https://orcid.org/0009-0007-4735-4323"
-  institution:
-    name: "Georgia State University"
-    city: Atlanta
-    region: GA
-    country: US
+  journal: "arXiv preprint"
   year: 2026
-  url: "https://github.com/kshitizregmi/amr-pattern-bacteria"
+  month: 12
+  date-released: "2026-12-23"
+  url: "https://arxiv.org/abs/2612.39329"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.39329"
+      description: "arXiv preprint"
